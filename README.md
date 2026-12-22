@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sanstha1/sanstha1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=000000&text=Santosh&fontColor=ffffff&fontSize=60" width="100%" alt="Santosh" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=FFFFFF&background=000000&pause=1000&center=true&vCenter=true&width=500&lines=Web+Developer;Applied+Machine+Learning+Learner;Student+from+Nepal" alt="Web developer, machine learning learner, student from Nepal" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## About me
+
+- 🎓 Student doing Internships
+- 💻 I build practical web applications
+- 🤖 Shifting towards Engineering
+
+## Projects
+
+- 🛍️ **Thrift in KTM** (in progress)
+
+## Tech stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind,nodejs,express,postgres,mysql,prisma,git,github&perline=6&theme=dark" alt="Next.js, React, JavaScript, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, Prisma, Git, GitHub" />
+</div>
+
+## Interests
+
+- Full-stack development
+- Software engineering
+- UI/UX design
+- System design
+- Problem-solving
+- Continuous learning
