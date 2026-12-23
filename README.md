@@ -19,7 +19,7 @@
 ## Tech stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind,nodejs,express,postgres,mysql,prisma,git,github&perline=6&theme=dark" alt="Next.js, React, JavaScript, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, Prisma, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind,nodejs,express,postgres,mysql,prisma,git,github,figma&perline=6&theme=dark" alt="Next.js, React, JavaScript, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL, MySQL, Prisma, Git, GitHub, Figma" />
 </div>
 
 ## Interests
