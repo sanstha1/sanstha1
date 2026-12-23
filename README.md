@@ -8,13 +8,13 @@
 
 ## About me
 
-- 🎓 Student doing Internships
-- 💻 I build practical web applications
-- 🤖 Shifting towards Engineering
+- Student doing Internships
+- I build practical web applications
+- Shifting towards Engineering
 
 ## Projects
 
-- 🛍️ **Thrift in KTM** (in progress)
+- **Thrift in KTM** (in progress)
 
 ## Tech stack
 
